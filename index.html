@@ -102,7 +102,7 @@
           <span class="status pub">ICLR 2027</span>
           <h4><a href="https://singhularadi.github.io/jeva">JEVA: Joint Encoders for Variational Action World Models</a></h4>
           <p class="by">Aditya Pratap Singh, Sanyam Mehta, Yixin Wang, Nima Fazeli, Bernadette Bucher</p>
-          <p>Trains an inverse dynamics model and a forward world model together through a continuous latent action. Action-free trajectories shape the dynamics, and a small labeled fraction ties the latent actions to real robot controls.</p>
+          <p>Trains a world model on mostly action-free video, with robot actions labeled for only a small fraction of transitions. Variance-reduced routing passes the world model the posterior mean of the latent action where a label exists and a sample everywhere else, removing the extra variance that sampling adds to training on sparsely labeled data.</p>
           <p class="links"><a href="https://singhularadi.github.io/jeva/static/jeva.pdf">Paper</a><a href="https://singhularadi.github.io/jeva">Project page</a></p>
         </div>
       </li>
