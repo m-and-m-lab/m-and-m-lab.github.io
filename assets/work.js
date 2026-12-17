@@ -37,6 +37,8 @@
   }
   function has(name) { return function (li) { return li.hasAttribute(name); }; }
   function year(li) { return li.getAttribute("data-date").slice(0, 4); }
+  // Highlights groups by venue year when a paper has one (data-year), e.g. a 2026 preprint at ICLR 2027.
+  function venueYear(li) { return li.getAttribute("data-year") || year(li); }
 
   function groups(view) {
     if (view === "areas") {
@@ -44,8 +46,11 @@
     }
     if (view === "highlights") {
       var years = [];
-      items.filter(has("data-highlight")).sort(byDate).forEach(function (li) {
-        var y = year(li);
+      items.filter(has("data-highlight")).sort(function (a, b) {
+        var x = venueYear(a), y = venueYear(b);
+        return x < y ? 1 : x > y ? -1 : byDate(a, b);
+      }).forEach(function (li) {
+        var y = venueYear(li);
         if (!years.length || years[years.length - 1].title !== y) years.push({ title: y, items: [] });
         years[years.length - 1].items.push(li);
       });

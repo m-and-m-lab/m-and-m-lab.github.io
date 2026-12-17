@@ -45,6 +45,7 @@
 <!-- RESEARCH. One list of papers; assets/work.js builds the three views from each <li>.
      Most recent shows only the newest year in the list.
        data-date="YYYY-MM"  sort order, and the year heading in Highlights
+       data-year="YYYY"     optional venue year; overrides the Highlights heading only
        data-area            space | representation | search (By area view)
        data-highlight       include in Highlights
      Status: "Preprint" means on arXiv (class="status"), workshop paper
@@ -94,10 +95,10 @@
           <p class="links"><a href="https://arxiv.org/abs/2610.19007">arXiv</a><a href="https://anton-arapin.github.io/action-jets-site">Project page</a></p>
         </div>
       </li>
-      <li data-date="2026-10" data-area="representation">
+      <li data-date="2026-10" data-year="2027" data-area="representation" data-highlight>
         <a class="thumb" href="https://singhularadi.github.io/jeva"><img src="assets/work/jeva.jpg" alt="JEVA overview diagram" loading="lazy"></a>
         <div>
-          <span class="status ws">Workshop paper, CoRL 2026</span>
+          <span class="status pub">ICLR 2027</span>
           <h4><a href="https://singhularadi.github.io/jeva">JEVA: Joint Encoders for Variational Action World Models</a></h4>
           <p class="by">Aditya Pratap Singh, Sanyam Mehta, Yixin Wang, Nima Fazeli, Bernadette Bucher</p>
           <p>Trains an inverse dynamics model and a forward world model together through a continuous latent action. Action-free trajectories shape the dynamics, and a small labeled fraction ties the latent actions to real robot controls.</p>
@@ -277,6 +278,7 @@
     <details>
       <summary>2026</summary>
       <ul class="news">
+        <li><span class="when">Dec 2026</span><p><a href="https://singhularadi.github.io/jeva">JEVA</a> was accepted to <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>.</p></li>
         <li><span class="when">Oct 2026</span><p>New preprints: <a href="https://chahyon-ku.github.io/owls/">OWLS</a>, <a href="https://anton-arapin.github.io/d3wm-site">D3WM</a>, and <a href="https://anton-arapin.github.io/action-jets-site">Action Jets</a>.</p></li>
         <li><span class="when">Sep 2026</span><p>Professor Bucher gave three workshop talks at <a href="https://2026.ieee-iros.org/">IROS 2026</a> in Pittsburgh: <a href="https://rethinking-uncertainty.github.io/">Rethinking Uncertainty for Modern Robotics Paradigms</a> (<a href="https://www.youtube.com/watch?v=imjRC79N4M0">talk recording</a>, <a href="https://www.youtube.com/watch?v=B_66MzxxHjs">panel recording</a>), <a href="https://www.ai-meets-autonomy.com/">AI Meets Autonomy</a> (<a href="https://www.youtube.com/watch?v=k00LIoPj3hc">talk recording</a>), and <a href="https://federicorollo.github.io/SeMaNa-Workshop/">SeMaNa</a> (<a href="https://www.youtube.com/watch?v=MWsrNtEAUxg">full workshop recording</a>).</p></li>
         <li><span class="when">Sep 2026</span><p>Professor Bucher spoke at the <a href="https://cmp.felk.cvut.cz/sixd/workshop_2026/">11th Workshop on Recovering 6D Object Pose</a> at <a href="https://eccv.ecva.net/Conferences/2026">ECCV 2026</a>: How Much Pose Does a Robot Need? Lessons from Mobile Manipulation.</p></li>
@@ -422,6 +424,6 @@
 </footer>
 
 <script src="assets/manifold.js?v=6"></script>
-<script src="assets/work.js?v=6"></script>
+<script src="assets/work.js?v=7"></script>
 </body>
 </html>
