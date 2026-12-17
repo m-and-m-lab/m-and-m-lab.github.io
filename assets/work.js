@@ -56,9 +56,8 @@
       });
       return years;
     }
-    // Most recent shows the newest year in the list, so it rolls over with the first paper of a new year.
-    var latest = items.map(year).sort().pop();
-    return [{ title: "", items: items.filter(function (li) { return year(li) === latest; }).sort(byDate) }];
+    // Most recent shows the papers marked data-recent, in the order they appear in the list.
+    return [{ title: "", items: items.filter(has("data-recent")) }];
   }
 
   function show(view) {

@@ -43,11 +43,12 @@
 <main>
 
 <!-- RESEARCH. One list of papers; assets/work.js builds the three views from each <li>.
-     Most recent shows only the newest year in the list.
+     Most recent shows only papers marked data-recent, in list order.
        data-date="YYYY-MM"  sort order, and the year heading in Highlights
        data-year="YYYY"     optional venue year; overrides the Highlights heading only
        data-area            space | representation | search (By area view)
        data-highlight       include in Highlights
+       data-recent          include in Most recent (order = order in this list)
      Status: "Preprint" means on arXiv (class="status"), workshop paper
      (class="status ws"), published (class="status pub"). Do not name venues a
      paper is submitted to. -->
@@ -65,27 +66,7 @@
     <p class="view-note" id="view-note"></p>
     <div id="work-list">
     <ul class="work">
-      <li data-date="2026-10" data-area="space">
-        <a class="thumb" href="https://chahyon-ku.github.io/owls/"><img src="assets/work/owls.jpg" alt="A rover with a camera view and the value map OWLS plans over" loading="lazy"></a>
-        <div>
-          <span class="status">Preprint, earlier version at a CVPR 2026 workshop</span>
-          <h4><a href="https://chahyon-ku.github.io/owls/">OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation</a></h4>
-          <p class="by">Chahyon Ku, Erica Tevere, Georgios Georgakis, Rudra Mukherjee, Bernadette Bucher</p>
-          <p>Plans directly over a vision-language model's dense features. A text prompt describing traversable terrain becomes the speed field of a minimum-time planner.</p>
-          <p class="links"><a href="https://arxiv.org/abs/2610.32596">arXiv</a><a href="https://chahyon-ku.github.io/owls/">Project page</a></p>
-        </div>
-      </li>
-      <li data-date="2026-10" data-area="representation">
-        <a class="thumb" href="https://anton-arapin.github.io/d3wm-site"><img src="assets/work/d3wm.jpg" alt="D3WM architecture diagram" loading="lazy"></a>
-        <div>
-          <span class="status">Preprint</span>
-          <h4><a href="https://anton-arapin.github.io/d3wm-site">Decoupled Drift-Diffusion World Models for Consistent Future Frame Prediction</a></h4>
-          <p class="by">Anton Arapin, Aditya Singh, Yixin Wang, Jun Gao, Bernadette Bucher</p>
-          <p>Predicts the deterministic next frame along with a map of where the scene is uncertain, then uses that map to guide a conditional diffusion process.</p>
-          <p class="links"><a href="https://arxiv.org/abs/2610.19212">arXiv</a><a href="https://anton-arapin.github.io/d3wm-site">Project page</a></p>
-        </div>
-      </li>
-      <li data-date="2026-10" data-area="representation">
+      <li data-date="2026-10" data-recent data-area="representation">
         <a class="thumb" href="https://anton-arapin.github.io/action-jets-site"><img src="assets/work/actionjets.jpg" alt="Action Jets overview: a local model of how frames change with each action axis" loading="lazy"></a>
         <div>
           <span class="status ws">Workshop paper, CoRL 2026</span>
@@ -95,7 +76,27 @@
           <p class="links"><a href="https://arxiv.org/abs/2610.19007">arXiv</a><a href="https://anton-arapin.github.io/action-jets-site">Project page</a></p>
         </div>
       </li>
-      <li data-date="2026-10" data-year="2027" data-area="representation" data-highlight>
+      <li data-date="2026-10" data-recent data-area="representation">
+        <a class="thumb" href="https://anton-arapin.github.io/d3wm-site"><img src="assets/work/d3wm.jpg" alt="D3WM architecture diagram" loading="lazy"></a>
+        <div>
+          <span class="status">Preprint</span>
+          <h4><a href="https://anton-arapin.github.io/d3wm-site">Decoupled Drift-Diffusion World Models for Consistent Future Frame Prediction</a></h4>
+          <p class="by">Anton Arapin, Aditya Singh, Yixin Wang, Jun Gao, Bernadette Bucher</p>
+          <p>Predicts the deterministic next frame along with a map of where the scene is uncertain, then uses that map to guide a conditional diffusion process.</p>
+          <p class="links"><a href="https://arxiv.org/abs/2610.19212">arXiv</a><a href="https://anton-arapin.github.io/d3wm-site">Project page</a></p>
+        </div>
+      </li>
+      <li data-date="2026-10" data-recent data-area="space">
+        <a class="thumb" href="https://chahyon-ku.github.io/owls/"><img src="assets/work/owls.jpg" alt="A rover with a camera view and the value map OWLS plans over" loading="lazy"></a>
+        <div>
+          <span class="status">Preprint, earlier version at a CVPR 2026 workshop</span>
+          <h4><a href="https://chahyon-ku.github.io/owls/">OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation</a></h4>
+          <p class="by">Chahyon Ku, Erica Tevere, Georgios Georgakis, Rudra Mukherjee, Bernadette Bucher</p>
+          <p>Plans directly over a vision-language model's dense features. A text prompt describing traversable terrain becomes the speed field of a minimum-time planner.</p>
+          <p class="links"><a href="https://arxiv.org/abs/2610.32596">arXiv</a><a href="https://chahyon-ku.github.io/owls/">Project page</a></p>
+        </div>
+      </li>
+      <li data-date="2026-10" data-recent data-year="2027" data-area="representation" data-highlight>
         <a class="thumb" href="https://singhularadi.github.io/jeva"><img src="assets/work/jeva.jpg" alt="JEVA overview diagram" loading="lazy"></a>
         <div>
           <span class="status pub">ICLR 2027</span>
@@ -185,7 +186,7 @@
           <p class="links"><a href="https://arxiv.org/abs/2312.03275">arXiv</a><a href="http://naoki.io/portfolio/vlfm.html">Project page</a></p>
         </div>
       </li>
-      <li data-date="2022-04" data-area="search" data-highlight>
+      <li data-date="2022-04" data-area="search">
         <a class="thumb" href="https://ggeorgak11.github.io/uncertainty-nav-project/"><img src="assets/work/l2m.jpg" alt="Semantic map predicted beyond the field of view" loading="lazy"></a>
         <div>
           <span class="status pub">ICLR 2022</span>
@@ -195,7 +196,7 @@
           <p class="links"><a href="https://arxiv.org/abs/2106.15648">arXiv</a><a href="https://ggeorgak11.github.io/uncertainty-nav-project/">Project page</a><a href="https://github.com/ggeorgak11/L2M">Code</a></p>
         </div>
       </li>
-      <li data-date="2022-03" data-area="search" data-highlight>
+      <li data-date="2022-03" data-area="search">
         <a class="thumb" href="https://ggeorgak11.github.io/uncertainty-nav-project/"><img src="assets/work/upen.jpg" alt="Occupancy prediction used for path selection" loading="lazy"></a>
         <div>
           <span class="status pub">ICRA 2022</span>
@@ -205,7 +206,7 @@
           <p class="links"><a href="https://arxiv.org/abs/2202.11907">arXiv</a><a href="https://ggeorgak11.github.io/uncertainty-nav-project/">Project page</a><a href="https://github.com/ggeorgak11/UPEN">Code</a></p>
         </div>
       </li>
-      <li data-date="2022-02" data-highlight>
+      <li data-date="2022-02">
         <a class="thumb" href="https://sites.google.com/view/bridgedata"><img src="assets/work/bridge.jpg" alt="A robot arm from the Bridge Data dataset" loading="lazy"></a>
         <div>
           <span class="status pub">RSS 2022</span>
@@ -215,7 +216,7 @@
           <p class="links"><a href="https://arxiv.org/abs/2109.13396">arXiv</a><a href="https://sites.google.com/view/bridgedata">Project page</a></p>
         </div>
       </li>
-      <li data-date="2019-10" data-highlight>
+      <li data-date="2019-10">
         <a class="thumb" href="https://www.robonet.wiki/"><img src="assets/work/robonet.jpg" alt="Robots from the RoboNet dataset" loading="lazy"></a>
         <div>
           <span class="status pub">CoRL 2019</span>
@@ -424,6 +425,6 @@
 </footer>
 
 <script src="assets/manifold.js?v=6"></script>
-<script src="assets/work.js?v=7"></script>
+<script src="assets/work.js?v=8"></script>
 </body>
 </html>
